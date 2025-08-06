@@ -1,0 +1,2 @@
+# PrimeiraAplicacaoDotCoreWeb
+PrimeiraAplicacaoDotCoreWeb do sor Uriel
